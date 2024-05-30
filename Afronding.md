@@ -1,3 +1,6 @@
+
+***
+
 # Afronding
 
 **Annelinde**
@@ -9,3 +12,11 @@ Uiteindelijk ben ik in mijn eentje overgebleven. Het is nu dus niet meer echt mo
 * Ik heb de like button in het initiatief gezet met een werkende POST-route.
 * Ik heb het aanmeld formulier voor het aanmelden van een initiatief op de homepagina gezet met een werkende POST-route.
 * Ik heb om de site wat meer pleasurable te maken, nog geprobeerd hearts toe te voegen bij de like button. Het is de bedoeling dat deze hartjes in beeld komen wanneer er op de like button wordt gedrukt en er een extra like bij komt.
+
+## Kampvuursessie (alleen)
+
+## Sprint review opdrachtgever 
+
+> donderdag 30 mei 2024
+
+
