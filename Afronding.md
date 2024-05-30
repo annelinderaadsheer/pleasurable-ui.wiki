@@ -15,7 +15,7 @@ Uiteindelijk ben ik in mijn eentje overgebleven. Het is nu dus niet meer echt mo
 
 ## Kampvuursessie (alleen)
 
-## Sprint review opdrachtgever 
+## Sprint review / presentatie opdrachtgever 
 
 > donderdag 30 mei 2024
 
