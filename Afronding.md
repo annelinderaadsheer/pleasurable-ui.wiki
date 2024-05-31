@@ -20,3 +20,7 @@ Uiteindelijk ben ik in mijn eentje overgebleven. Het is nu dus niet meer echt mo
 > donderdag 30 mei 2024
 
 
+## Integreren
+
+Ik heb de website online live gezet via Render.
+
